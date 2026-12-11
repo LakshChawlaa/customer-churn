@@ -132,6 +132,8 @@ The confusion matrix evaluates the performance of the XGBoost classification mod
 - 183 churn customers were incorrectly classified as non-churning.
 - The model achieved 79.70% accuracy and 51.07% recall.
 
-- ![XGBoost Confusion Matrix](customer-churn/xgboost_confusion_matrix.png)
+
+![XGBoost Confusion Matrix](xgboost_confusion_matrix.png)
+
 
 
