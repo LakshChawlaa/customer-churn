@@ -54,3 +54,38 @@ Open the Jupyter Notebook and run the cells.
 
 ## Author
 Laksh Chawla
+
+
+
+## Model Performance
+
+Two Machine Learning models were trained and evaluated.
+
+### 1. Random Forest Classifier
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 76.93% |
+| Precision | 55.88% |
+| Recall | 62.30% |
+| F1 Score | 58.91% |
+| ROC-AUC | 82.11% |
+
+### 2. XGBoost Classifier
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 79.70% |
+| Precision | 64.97% |
+| Recall | 51.07% |
+| F1 Score | 57.19% |
+| ROC-AUC | Not available |
+
+### Model Comparison
+
+- Random Forest achieved higher Recall and F1 Score.
+- XGBoost achieved higher Accuracy and Precision.
+- Random Forest achieved a ROC-AUC score of 82.11%.
+
+Both models were evaluated using classification metrics and a classification report.
+
