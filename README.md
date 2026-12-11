@@ -89,3 +89,44 @@ Two Machine Learning models were trained and evaluated.
 
 Both models were evaluated using classification metrics and a classification report.
 
+
+## Model Comparison
+
+Random Forest and XGBoost were trained and evaluated to compare their performance.
+
+### Performance Analysis
+
+- XGBoost achieved higher accuracy and precision.
+- Random Forest achieved better recall.
+- Random Forest achieved a slightly better F1-score.
+- XGBoost shows a higher ROC-AUC in the comparison graph.
+
+### Conclusion
+
+Both models have different strengths.
+
+Random Forest is better at identifying customers who are likely to churn because it achieved higher recall.
+
+XGBoost achieved higher accuracy and precision.
+
+The final model selection depends on the business objective.
+
+
+## Confusion Matrix - XGBoost
+
+The confusion matrix evaluates the performance of the XGBoost classification model.
+
+| Metric | Value |
+|---|---:|
+| True Negative | 932 |
+| False Positive | 103 |
+| False Negative | 183 |
+| True Positive | 191 |
+
+### Observations
+- Correctly identified 932 non-churning customers.
+- Correctly identified 191 churning customers.
+- 183 churn customers were incorrectly classified as non-churning.
+- The model achieved 79.70% accuracy and 51.07% recall.
+
+
