@@ -133,7 +133,9 @@ The confusion matrix evaluates the performance of the XGBoost classification mod
 - The model achieved 79.70% accuracy and 51.07% recall.
 
 
-![XGBoost Confusion Matrix](xgboost_confusion_matrix.png)
+
+![XGBoost Confusion Matrix](./xgboost_confusion_matrix.png)
+
 
 
 
