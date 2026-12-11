@@ -110,6 +110,9 @@ Random Forest is better at identifying customers who are likely to churn because
 XGBoost achieved higher accuracy and precision.
 
 The final model selection depends on the business objective.
+## Model Comparison Visualization
+
+![Random Forest vs XGBoost](coustomer%20churn/model_comparison.png)
 
 
 ## Confusion Matrix - XGBoost
