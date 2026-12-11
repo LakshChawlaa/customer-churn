@@ -134,7 +134,7 @@ The confusion matrix evaluates the performance of the XGBoost classification mod
 
 
 
-![XGBoost Confusion Matrix](./xgboost_confusion_matrix.png)
+![XGBoost Confusion Matrix](coustomer churn/xgboost_confusion_matrix.png)
 
 
 
